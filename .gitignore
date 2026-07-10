@@ -1,0 +1,17 @@
+cat > .gitignore << 'EOF'
+# Virtual environment
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+EOF
